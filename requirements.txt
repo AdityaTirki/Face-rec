@@ -1,0 +1,16 @@
+AI & Deep Learning
+deepface
+tf-keras
+tensorflow
+Database & Search
+faiss-cpu
+numpy
+Computer Vision
+opencv-python
+pillow
+GUI (Interface)
+customtkinter
+packaging
+Audio & System (Windows)
+pyttsx3
+pywin32
